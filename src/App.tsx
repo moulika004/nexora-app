@@ -45,10 +45,6 @@ function Brand({ large = false }: { large?: boolean }) {
   if (large && !failed) {
     return (
       <picture>
-        <source
-          media="(prefers-reduced-motion: reduce)"
-          srcSet={stillLogo}
-        />
 
         <img
           src={revealLogo}
